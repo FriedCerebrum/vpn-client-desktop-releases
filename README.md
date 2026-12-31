@@ -62,3 +62,16 @@
 
 Версия для Android живёт в отдельном репозитории,
 [vpn-client-releases](https://github.com/FriedCerebrum/vpn-client-releases): потоки релизов независимы.
+## Лицензии и исходные коды RDP-VPN
+Публичный пакет лицензий, уведомлений и исходных кодов RDP-VPN Phase 6:
+[compliance-2026-12-31](https://github.com/FriedCerebrum/rdp-vpn-releases/releases/tag/compliance-2026-12-31).
+В нём опубликованы `licenses-and-notices-2026-12-31.tar.gz`, `SOURCE_OFFER.md`, исходные пакеты Xray-core/Remnawave
+и контрольные суммы `SHA256SUMS`/`RELEASE_SHA256SUMS`.
+
+Начиная со следующего релиза приложения к релизу прикладываются
+`licenses-and-notices-2026-12-31.tar.gz`, `SOURCE_OFFER.md`, `NOTICE`, `LICENSE` и
+`source-packages-manifest.json` из этого пакета (их хеши входят в `SHA256SUMS` релиза приложения);
+полные исходные пакеты и их контрольные суммы доступны по ссылке на compliance-релиз выше.
+Лицензии и notices RDP sidecar и патчей (Apache-2.0: `LICENSE`, `NOTICE`, `SOURCE_OFFER.md`) входят в папку `rdp`
+установленной версии с RDP-транспортом; исходники приложения по-прежнему публикуются в
+`vpnapp-desktop-<версия>-src.tar.gz` каждого релиза.
